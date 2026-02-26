@@ -1,0 +1,37 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.2.11415.280
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KeyBankFilterTestApp", "LLCFilterApp\KeyBankFilterTestApp.csproj", "{26C13A4E-5704-46DC-8AF9-499790E9BE64}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{27F3C2BA-FE35-43D6-9243-7DDD14E84D07}"
+	ProjectSection(SolutionItems) = preProject
+		Transactions.sql = Transactions.sql
+		TransactionsQuery.sql = TransactionsQuery.sql
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BulkTransactionsApp", "..\BulkTransactionsApp_With_Sln\BulkTransactionsApp\BulkTransactionsApp.csproj", "{F4293609-956B-DA3A-BDB0-95BD518D3EC9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{26C13A4E-5704-46DC-8AF9-499790E9BE64}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{26C13A4E-5704-46DC-8AF9-499790E9BE64}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{26C13A4E-5704-46DC-8AF9-499790E9BE64}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{26C13A4E-5704-46DC-8AF9-499790E9BE64}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F4293609-956B-DA3A-BDB0-95BD518D3EC9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F4293609-956B-DA3A-BDB0-95BD518D3EC9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F4293609-956B-DA3A-BDB0-95BD518D3EC9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F4293609-956B-DA3A-BDB0-95BD518D3EC9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F1F3063E-8BFD-4DAC-ABB7-0595227AC7B5}
+		        SolutionGuid = {1A5A11A2-432D-4B2A-83F1-C3C2C09F0248}
+	EndGlobalSection
+EndGlobal
